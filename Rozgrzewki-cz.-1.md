@@ -32,13 +32,13 @@ A teraz trochę minigier improwizacyjnych:
 2,3,5 słów – 3 osoby improwizują scenkę. Mogą być np. w określonym miejscu niech to będzie
 pub. Gracz pierwszy używa tylko 2 słów w jednej wypowiedzi, gracz drugi 3 słów, a gracz trzeci 5
 słów. Toczy się dialog W praktyce wygląda to tak:
-gracz 1: hej przystojniaku
-gracz 3: wreszcie spotykamy się w realu
-gracz 1: wyglądasz inaczej…
-gracz 2: Grażyna? Co Ty…
-gracz 1: Stefan? Boże…
-gracz 2: Jak mogłaś, kobieto!
-gracz 3: przepraszam bardzo, kim pan jest?
+<br>gracz 1: hej przystojniaku
+<br>gracz 3: wreszcie spotykamy się w realu
+<br>gracz 1: wyglądasz inaczej…
+<br>gracz 2: Grażyna? Co Ty…
+<br>gracz 1: Stefan? Boże…
+<br>gracz 2: Jak mogłaś, kobieto!
+<br>gracz 3: przepraszam bardzo, kim pan jest?
 Itd.
 dla ułatwienia można posłużyć się palcami dłoni do liczenia słów, czyli gdy gracz mówi słowo
 jednocześnie odgina jeden palec do góry, by się nie pogubić, dotyczy to zwłaszcza gracza 3.
