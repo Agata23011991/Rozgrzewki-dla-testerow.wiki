@@ -1,11 +1,10 @@
-
 Ponieważ na szkoleniu z podstaw testowania u Karoliny Pawłowskiej, dowiedziałam się, że
 również testerzy czasem potrzebują rozgrzać umysł, by pracować efektywniej, postanowiłam coś z
 siebie dać i podzielić się wiedzą jako aktorka kabaretowa, związana z improwizacjami
 kabaretowymi. Może się przyda!
 
-
 Zacznijmy od czegoś łatwego:
+
 Klaskanie – grupa stoi w kręgu. Jedno klaśnięcie – impuls idzie w jednym kierunku, gdy ktoś
 klaśnie dwa razy impuls idzie w przeciwnym kierunku. Ćwiczenie musi dziać się w szybkim
 tempie. Kto się pomyli odpada (chyba że grupa jest mała). Dla utrudnienia można zamknąć oczy.
@@ -29,7 +28,8 @@ odpowiedniej osoby.
 
 
 A teraz trochę minigier improwizacyjnych:
-2,3,5 słów – 3 osoby improwizują scenkę. Mogą być np. w określonym miejscu niech to będzie
+
+<br>2,3,5 słów – 3 osoby improwizują scenkę. Mogą być np. w określonym miejscu niech to będzie
 pub. Gracz pierwszy używa tylko 2 słów w jednej wypowiedzi, gracz drugi 3 słów, a gracz trzeci 5
 słów. Toczy się dialog W praktyce wygląda to tak:
 <br>gracz 1: hej przystojniaku
@@ -39,28 +39,30 @@ słów. Toczy się dialog W praktyce wygląda to tak:
 <br>gracz 1: Stefan? Boże…
 <br>gracz 2: Jak mogłaś, kobieto!
 <br>gracz 3: przepraszam bardzo, kim pan jest?
-Itd.
+<br>Itd.
 dla ułatwienia można posłużyć się palcami dłoni do liczenia słów, czyli gdy gracz mówi słowo
 jednocześnie odgina jeden palec do góry, by się nie pogubić, dotyczy to zwłaszcza gracza 3.
-zmiana kwestii – dwóch graczy improwizuje scenkę. W kwestii wyboru może to być zarówno
+
+<br>zmiana kwestii – dwóch graczy improwizuje scenkę. W kwestii wyboru może to być zarówno
 wybór miejsca akcji, jak i określenie konkretnie postaci (warto je nadawać ogólnie, co daje większe
 pole do działania np. piosenkarka zamiast Edyta Górniak). Wybierana jest osoba trzecia tzw.
 moderator, który robi „zmianę”. Toczy się dialog, załóżmy, że w sklepie. W praktyce wygląda to
 tak:
-gracz 1: dzień dobry, poproszę mleko...
-moderator: zmiana!
-gracz 1: ...przyszedłem Wam tylko powiedzieć, że macie za drogo!
-moderator: zmiana!
-gracz 1: ...gdzie ja jestem (napruty jak autobus)?
-gracz 2: jest pan w sklepie, czy dobrze się pan czuje?
-moderator: zmiana!
-gracz 2: nie sprzedajemy napranym klientom
-moderator: zmiana!
-gracz 2: czemu w ogóle wybrałam pracę w sklepie
-gracz 1: nie wiem, ale świetnie Ci idzie (dalej napruty i musi taki być dopóki nie otrzyma zmiany
+<br>gracz 1: dzień dobry, poproszę mleko...
+<br>moderator: zmiana!
+<br>gracz 1: ...przyszedłem Wam tylko powiedzieć, że macie za drogo!
+<br>moderator: zmiana!
+<br>gracz 1: ...gdzie ja jestem (napruty jak autobus)?
+<br>gracz 2: jest pan w sklepie, czy dobrze się pan czuje?
+<br>moderator: zmiana!
+<br>gracz 2: nie sprzedajemy napranym klientom
+<br>moderator: zmiana!
+<br>gracz 2: czemu w ogóle wybrałam pracę w sklepie
+<br>gracz 1: nie wiem, ale świetnie Ci idzie (dalej napruty i musi taki być dopóki nie otrzyma zmiany
 od moderatora – konsekwencja postaci)
-itd.
-zmiana postaci – dwóch graczy improwizuje scenkę. Wyznaczamy im postacie np. pielęgniarka i
+<br>itd.
+
+<br>zmiana postaci – dwóch graczy improwizuje scenkę. Wyznaczamy im postacie np. pielęgniarka i
 żołnierz. Toczą swobodnie dialog, dopóki moderator nie mowie „zmiana” wtedy zamieniają się
 miejscami, a co za tym idzie również postaciami i kontynuują tak, jak przerwano im w pierwotnych
 rolach.
